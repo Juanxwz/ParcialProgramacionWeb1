@@ -1,0 +1,30 @@
+body {
+    font-family: Arial sans-serif;
+    font: size 2px;
+    background: #e6e6e6;
+}
+
+h1 {
+    color: #333;
+}
+
+.producto {
+    border: 1px solid #ddd;
+    padding: 10px margin: 10px;
+}
+
+.col-md-4 .img-fluid{
+    height: 20px;
+    width: 20px;
+    border: #333;
+}
+
+.btn .btn-primary{
+
+    color: #000;
+
+    cursor: pointer;
+}
+
+
+

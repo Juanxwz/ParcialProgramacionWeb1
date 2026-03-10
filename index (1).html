@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand">TechStore</a>
+
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link active" href="#Inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="container mt-4">
+        <h1>Bienvenidos a TechStore</h1>
+        <p id="descripcion">La mejor tienda de tecnología, diseñada para innovadores y gamers.</p>
+
+        <button class="btn btn-primary" onclick="cambiarTexto()">Cambiar texto</button>
+        <button class="btn btn-secondary" onclick="modoOscuro()">Modo oscuro</button>
+    </header>
+
+    <section class="container mt-5" id="productos">
+
+        <h2>Productos Destacados</h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <h4>Laptop Gamer</h4>
+                <p>Potente laptop para juegos</p>
+                <img src="https://www.asus.com/media/Odin/Websites/global/ProductLine/20200824120814.jpg?webp" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Mouse Gamer</h4>
+                <p>Mouse gamer de alta presicion, diseñado para juegos competitivos</p>
+                <img src="https://drago.com.co/wp-content/uploads/2020/08/mouse-logitech-gamer-g203--600x600.jpg" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Diademas gamer</h4>
+                <p>Audifonos con un muy buen sonido, supresion de ruido y diversos controles</p>
+                <img src="" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Silla Gamer</h4>
+                <p>Silla con excelente comodidad</p>
+                <img src="https://www.pcware.com.co/wp-content/uploads/2024/05/G18I-ST50_0211.jpg" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+
+            <h2>Componentes de hardware</h2>
+
+            <p>En este apartado podras escoger los componentes para tu pc gamer </p>
+
+            <div class="col-md-4">
+                <h4>Tarjeta grafica</h4>
+                <p>Tarjeta grafica Nvidia 3050ti diseñada para juegos exigentes con graficos altos, muy buen rendimiento</p>
+                <img src="https://enjoyvideogames.com.co/wp-content/uploads/2025/03/1024-1000x1000.png.jpg" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                 <h4>Procesador</h4>
+                <p>Procesador ryzen, ofrece muy buena calidad y permite trabajar multitarea</p>
+                <img src="https://reset.net.co/wp-content/uploads/2024/02/Procesador-AMD-Ryzen-5-5600G-principal.webp" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                 <h4>Gavinete</h4>
+                <p>Gabinete o caja, con buena salida de aire y tamaño ideal</p>
+                <img src="https://tigercomputadores.com/wp-content/uploads/CUBE-XL-600x600.png" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Memorias ram</h4>
+                <p>Memoria ram ddr4 de 3200mhz</p>
+                <img src="https://www.pcware.com.co/wp-content/uploads/2024/05/G18I-ST50_0211.jpg" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Fuente de poder </h4>
+                <p>Fuente de poder certificada de 850w</p>
+                <img src="https://jyrtechnology.com.co/wp-content/uploads/2024/02/PSU-007-6.jpg" class="img-fluid">
+                <button class="btn btn-success" onclick="agregarCarrito()">Agregar</button>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="container mt-5" id="contacto">
+
+        <h2>Contacto</h2>
+
+        <form id="formContacto">
+
+            <input type="text" id="nombre" placeholder="Nombre" class="form-control mb-2">
+
+            <input type="text" id="edad" placeholder="Edad" class="form-control mb-2>
+
+            <input type="text" id="genero" placeholder="Genero" class="form-control mb-2">
+
+            <input type="email" id="correo" placeholder="Correo" class="form-control mb-2">
+            
+            <input type="text" id="numero" placeholder="Numero" class="form-control mb-2">
+
+
+
+
+
+            <textarea id="mensaje" class="form-control mb-2"></textarea>
+
+            <button class="btn btn-primary" onclick="enviarFormulario()">Enviar</button>
+
+        </form>
+
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
